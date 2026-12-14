@@ -2,7 +2,16 @@
 
 Chrome extension for routing Telegram domains through SOCKS5. The settings cover all regular Telegram tabs in the profile. Other websites connect directly, overriding any existing proxy while enabled.
 
-1. Open chrome://extensions, enable Developer mode, and load the unpacked outputs/telegram-proxy folder.
+## Extension preview
+
+<table>
+<tr><th>SOCKS5 settings</th><th>Connection options</th></tr>
+<tr><td valign="top"><img src="docs/setup.png" width="360" alt="Proxy off with the local Tor address entered"></td><td valign="top"><img src="docs/tunnel.png" width="360" alt="Local Tor and VPN controls"><br><img src="docs/search.png" width="360" alt="Automatic search and manual proxy list controls"></td></tr>
+</table>
+
+## Getting started
+
+1. Download and extract the repository. Open chrome://extensions, enable Developer mode, and load the unpacked outputs/telegram-proxy folder.
 2. For the optional Windows x64 tunnel, run outputs/telegram-tunnel/Start-Telegram-Tunnel.ps1 and wait for 100% bootstrap.
 3. Choose **Use Tor tunnel (19050)** and reload Telegram Web. Turn the extension off before stopping the tunnel.
 
