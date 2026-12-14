@@ -1,0 +1,5 @@
+/work/*
+!/work/verify.mjs
+/outputs/*.zip
+/outputs/telegram-tunnel/data/
+/outputs/telegram-proxy/VPN-GATE-TRIAL.md

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telegram Only Proxy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><span class="logo" aria-hidden="true">➤</span><div><h1>Telegram Only</h1><p>Your browsing, separate.</p></div></header>
+  <div class="status"><span id="indicator"></span><strong id="status">Checking settings…</strong></div>
+  <p id="connection" role="status" aria-live="polite">No connection check yet.</p>
+  <p class="scope">All regular Telegram tabs use this proxy. Other websites connect directly.</p>
+  <form id="settings">
+    <label for="host">SOCKS5 server</label>
+    <div class="endpoint"><input id="host" placeholder="IP address or hostname" required autocomplete="off" aria-label="Proxy hostname"><input id="port" placeholder="1080" required type="number" min="1" max="65535" aria-label="Proxy port"></div>
+    <p class="hint">Use a SOCKS5 proxy that needs no username or password.</p>
+    <button id="enable" type="submit">Enable for Telegram</button>
+    <button id="test" type="button" class="secondary" disabled>Test connection</button>
+    <button id="disable" type="button" class="secondary" disabled>Turn off</button>
+  </form>
+  <section>
+    <h2>Local VPN connection</h2>
+    <p>Free Tor tunnel: run Start-Telegram-Tunnel.ps1 from the tunnel package, then connect here. Tor is a SOCKS tunnel; it does not require a VPN account.</p>
+    <button id="tor" type="button">Use Tor tunnel (19050)</button>
+    <p>Already running a VPN-backed SOCKS5 server on this computer? Connect to 127.0.0.1:1080 and test Telegram. This button does not install or start a VPN.</p>
+    <button id="local" type="button" class="secondary">Test local VPN proxy</button>
+  </section>
+  <section><h2>Need a free proxy?</h2><p>Public proxies are unverified, may be slow or offline, and can see your destination IPs. Telegram HTTPS still encrypts your connection. Never accept certificate warnings.</p>
+    <button id="find" type="button">Find working proxy</button>
+    <p id="search" role="status" aria-live="polite">Tests up to 12 servers. Telegram routing changes during testing. Turn off to stop.</p>
+    <button id="fetch" class="secondary" type="button">Fetch free SOCKS5 list</button>
+    <label id="proxy-label" for="proxies" hidden>Choose a server, then enable</label>
+    <select id="proxies" hidden><option value="">Choose a public proxy…</option></select>
+  </section>
+  <p id="message" role="status" aria-live="polite"></p>
+  <footer>Reload Telegram after changing settings. Calls and external links may use other connections. Incognito is excluded.</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

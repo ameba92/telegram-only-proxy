@@ -1,0 +1,30 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; color: #e8eff6; background: #111b27; }
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; padding: 22px; }
+header { display: flex; gap: 13px; align-items: center; margin-bottom: 23px; }
+.logo { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 15px; background: #299ed8; font-size: 28px; }
+h1 { font-size: 20px; margin: 0 0 3px; }
+header p { margin: 0; color: #a0b2c3; font-size: 12px; }
+.status { display: flex; align-items: center; gap: 9px; font-size: 13px; }
+#indicator { width: 9px; height: 9px; border-radius: 50%; background: #8190a0; flex-shrink: 0; }
+#indicator.active { background: #53d5ad; }
+#indicator.testing { background: #f5c66d; }
+#indicator.failed { background: #ff8b8b; }
+#connection { font-size: 12px; line-height: 1.5; color: #bac9d7; }
+p, footer { line-height: 1.5; }
+.scope { font-size: 12px; color: #bac9d7; margin: 10px 0 21px; }
+label { display: block; font-size: 12px; font-weight: 600; margin: 13px 0 8px; }
+.endpoint { display: grid; grid-template-columns: 1fr 80px; gap: 8px; }
+input, select { width: 100%; border: 1px solid #3d5064; background: #192839; color: #edf5fc; padding: 11px; border-radius: 8px; min-width: 0; }
+input:focus, select:focus, button:focus-visible { outline: 2px solid #80ceff; outline-offset: 2px; }
+.hint { font-size: 11px; color: #a0b2c3; }
+button { width: 100%; border: 0; border-radius: 8px; padding: 12px; margin-top: 8px; background: #38a9e5; color: #071b2c; font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+button.secondary { background: #23364a; color: #deebf8; }
+button:hover { filter: brightness(1.12); }
+button:disabled { opacity: .45; cursor: default; }
+section { border-top: 1px solid #304154; margin-top: 22px; padding-top: 16px; }
+h2 { margin: 0; font-size: 14px; }
+section p, footer { font-size: 11px; color: #a0b2c3; }
+#message { font-size: 12px; color: #ffd6a0; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #304154; padding-top: 12px; margin-top: 18px; }
+[hidden] { display: none !important; }

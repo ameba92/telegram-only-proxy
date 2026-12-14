@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram Only Proxy",
+  "version": "1.4.0",
+  "minimum_chrome_version": "110",
+  "description": "Route Telegram websites through a SOCKS5 proxy while other websites connect directly.",
+  "permissions": ["proxy", "storage"],
+  "host_permissions": ["https://raw.githubusercontent.com/*", "https://web.telegram.org/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Telegram Only Proxy" }
+}
